@@ -28,14 +28,14 @@
 
 ## 📈 Activity Graph
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Minori-ty&theme=dracula)](https://github.com/Ashutosh00710/github-readme-activity-graph)
+[![Minori-ty's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Minori-ty&theme=github&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats-phf9.vercel.app/api?username=Minori-ty&show_icons=true&theme=vue&exclude_forks=true&count_private=true&cache_seconds=3600&v=1)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Minori-ty&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=Minori-ty&include_all_commits=true&theme=light_github)
 
 ---
 
 ## 📈 Top Languages
 
-![Top Languages Compact](https://github-readme-stats-phf9.vercel.app/api/top-langs/?username=Minori-ty&langs_count=6&exclude_forks=tru&cache_seconds=3600&v=1)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Minori-ty&langs_count=4&theme=light_github)](https://github-stats-extended.vercel.app/api/top-langs?username=Minori-ty&langs_count=4&theme=light_github)
